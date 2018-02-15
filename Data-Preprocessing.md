@@ -4,8 +4,7 @@ Machine Learning is a field of computer science that gives computers the ability
 ## Table of Contents
 * [Importing Data](#importing-data)
 * [Missing Data](#missing-data)
-* [Categorical Data](#categorical-data)
-* [Label Encoding](#label-encoding)
+* [Categorical Data & Label Encoding](#categorical-data--label-encoding)
 * [Dummy Encoding](#dummy-encoding)
 * [Splitting the Dataset](#splitting-the-dataset)
 * [Feature Scaling](#feature-scaling)
@@ -35,10 +34,10 @@ An independent variable (IV) – is a variable that is causing the dependent var
 We can use the pandas [.iloc](http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html) function to output all columns and rows for both variables. To get the values we would add .values to the end of the function.
 
 ```python
-# Outputs the columns Country -> Salary + all it's values - Dependent Variable (DV)
+# Outputs the columns Country -> Salary + all it's values - Independent Variable (IV)
 X = dataset.iloc[:, :-1].values
 
-# Outputs the last column + all its values - Independent Variable (IV)
+# Outputs the last column + all its values - Dependent Variable (DV)
 y = dataset.iloc[:, 3].values
 ```
 
@@ -46,7 +45,7 @@ y = dataset.iloc[:, 3].values
 Sometimes our dataset will have empty fields. In order to prevent any errors with our models we need to occupy this space. One method is to fill them with the mean of each column. This can be done using the [imputer class](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Imputer.html) from the Scikit-Learn library.
 
 ```python
-# Import library and function
+# Import library and class
 from sklearn.preprocessing import Imputer
 
 # Initalize Imputer
@@ -59,13 +58,31 @@ imputer = imputer.fit(X[:, 1:3])
 X[:, 1:3] = imputer.transform(X[:, 1:3])
 ```
 
-### Categorical Data
+### Categorical Data & Label Encoding
+If your categorical data isn't a set of numbers, this needs to be converted to allow them to be recognised within our models. This can be done using the classes [Label Encoding](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html) and [One Hot Encoder](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html) from the Scikit-Learn library.
 
+```python
+# Import library and classes
+from sklearn.preprocessing import LabelEncoder, OneHotEncoder
 
+# Initalize LabelEncoder for IV
+labelEncoder_X = LabelEncoder()
 
-### Label Encoding
+# Change IV Values to an array of 'label numbers' & add them to X
+X[:, 0] = labelEncoder_X.fit_transform(X[:, 0])
 
+# Split the IV into 3 separate columns - only first column
+oneHotEncoder = OneHotEncoder(categorical_features=[0])
 
+# Initalize OneHotEncoder for IV & convert to array
+X = oneHotEncoder.fit_transform(X).toarray()
+
+# Initalize LabelEncoder for DV
+labelEncoder_y = LabelEncoder()
+
+# As yes & no responses - don't need to OneHotEncoder DV (binary responses)
+y = labelEncoder_y.fit_transform(y)
+```
 
 ### Dummy Encoding
 
