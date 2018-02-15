@@ -4,8 +4,7 @@ Machine Learning is a field of computer science that gives computers the ability
 ## Table of Contents
 * [Importing Data](#importing-data)
 * [Missing Data](#missing-data)
-* [Categorical Data & Label Encoding](#categorical-data-label-encoding--dummy-encoding)
-* [Dummy Encoding](#dummy-encoding)
+* [Categorical Data, Label Encoding & Dummy Encoding](#categorical-data-label-encoding--dummy-encoding)
 * [Splitting the Dataset](#splitting-the-dataset)
 * [Feature Scaling](#feature-scaling)
 
@@ -93,6 +92,9 @@ labelEncoder_y = LabelEncoder()
 # As yes & no responses - don't need to Dummy Encode DV (binary responses)
 y = labelEncoder_y.fit_transform(y)
 ```
+
+#### Dummy Variable Trap
+Sometimes you may encounter the dummy variable trap. This is when you have ALL your dummy encoded variables included in your model, doing this can prevent the regression from working properly. This is due to them being highly correlated. For example: if you have 9 dummy variables, you only need 8 to be included. Always remove 1 dummy variable from the total number.
 
 ### Splitting the Dataset
 We need to split the dataset into 2 sets: the test set & the training set. This is done to provide our model with enough information to make effective at making predictions. We train it on the majority of the data and then test its performance on a smaller sample. 
