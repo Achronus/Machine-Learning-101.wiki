@@ -1,0 +1,67 @@
+# What is Machine Learning?
+Machine Learning is a field of computer science that gives computers the ability to learn without being explicitly programmed. This is done through algorithms that learn from data you have trained them on. 
+
+## Table of Contents
+* [Importing Data](#importing-data)
+* [Missing Data](#missing-data)
+* [Categorical Data](#categorical-data)
+* [Label Encoding](#label-encoding)
+* [Dummy Encoding](#dummy-encoding)
+* [Splitting the Dataset](#splitting-the-dataset)
+* [Feature Scaling](#feature-scaling)
+
+## Data Preprocessing
+This is a core fundamental of a Machine Learning model. It is used to ensure that your data is prepared correctly for the model to accept the data from your dataset or database. 
+
+Preprocessing your data can be different for every model and dataset that is being used, it's important to understand the following rules when doing this.
+
+### Importing Data
+By far the most important step - importing the data. This can be done simply by using the pandas library via the [.read_csv()](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html) function.
+
+Here is an example:
+```python
+# Importing the dataset
+dataset = pd.read_csv('data.csv')
+```
+
+From there, you need to make sure the dependent variables and independent variables are being selected correctly.
+
+A dependent variable (DV) – is a variable that you are trying to explain. For example: How does a person’s salary change with the years of experience they have.
+
+An independent variable (IV) – is a variable that is causing the dependent variable to change. 
+
+![dataset example](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/dataset-example.png)
+
+We can use the pandas [.iloc[]](http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html) function to output all columns and rows for both variables. To get the values we would add .values to the end of the function.
+
+```python
+# Outputs the columns Country -> Salary + all it's values - Dependent Variable (DV)
+X = dataset.iloc[:, :-1].values
+
+# Outputs the last column + all its values - Independent Variable (IV)
+y = dataset.iloc[:, 3].values
+```
+
+### Missing Data
+
+
+
+### Categorical Data
+
+
+
+### Label Encoding
+
+
+
+### Dummy Encoding
+
+
+
+### Splitting the Dataset
+
+
+
+### Feature Scaling
+
+
