@@ -43,8 +43,21 @@ y = dataset.iloc[:, 3].values
 ```
 
 ### Missing Data
+Sometimes our dataset will have empty fields. In order to prevent any errors with our models we need to occupy this space. One method is to fill them with the mean of each column. This can be done using the [imputer function](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Imputer.html) from the Scikit-Learn library.
 
+```python
+# Import library and function
+from sklearn.preprocessing import Imputer
 
+# Initalize Imputer
+imputer = Imputer(missing_values="NaN", strategy="mean", axis=0)
+
+# Grab only the columns with the missing data
+imputer = imputer.fit(X[:, 1:3])
+
+# Replace the missing fields of data with the mean of the column
+X[:, 1:3] = imputer.transform(X[:, 1:3])
+```
 
 ### Categorical Data
 
