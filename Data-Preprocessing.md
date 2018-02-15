@@ -118,9 +118,17 @@ There are 2 types of Feature Scaling: Standardisation & Normalisation.
 
 ![feature scaling](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/feature-scaling.png)
 
-Not all algorithms need to have their datasets feature scaled & some of them need to use Normalisation over Standardisation. You can read more about this in an incredible blog by Sebastian Raschka [here](https://sebastianraschka.com/Articles/2014_about_feature_scaling.html).
+Standardisation is when features are rescaled to have the properties of a standard normal distribution. This means that the features are centred around 0 with a standard deviation of 1. Standardisation is commonly used in general Machine Learning models.
 
-In this example we are going to use Standardisation, this can be taken from the Scikit-Learn library using the [StandardScaler class](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html).
+Standard deviation is a measurement of spread that is used to calculate how spread out a set of data is. A low standard deviation means that the data is clustered around the mean/average and a high standard deviation means that the data is spread over a wider range of values.
+
+Normalisation, also known as Min-Max Scaling, is an alternative to Standardisation. This is when data is scaled to a fixed range (usually 0 to 1). The purpose of this it to end up with smaller standard deviations, which can prevent the effect of outliers. Normalisation is more commonly used in Deep Learning and image processing. 
+
+You can read more about this in an incredible blog by Sebastian Raschka [here](https://sebastianraschka.com/Articles/2014_about_feature_scaling.html).
+
+In this example I use Standardisation, this can be taken from the Scikit-Learn library using the [StandardScaler class](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html).
+
+Normalisation can be implemented using the [MinMaxScaler class](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html) from the Scikit-Learn library.
 
 ```python
 # Import library and classes
