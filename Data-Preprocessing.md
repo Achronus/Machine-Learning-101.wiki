@@ -16,7 +16,7 @@ This is a core fundamental of a Machine Learning model. It is used to ensure tha
 Preprocessing your data can be different for every model and dataset that is being used, it's important to understand the following rules when doing this.
 
 ### Importing Data
-By far the most important step - importing the data. This can be done simply by using the pandas library via the [.read_csv()](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html) function.
+By far the most important step - importing the data. This can be done simply by using the pandas library via the [.read_csv](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html) function.
 
 Here is an example:
 ```python
@@ -32,7 +32,7 @@ An independent variable (IV) – is a variable that is causing the dependent var
 
 ![dataset example](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/dataset-example.png)
 
-We can use the pandas [.iloc[]](http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html) function to output all columns and rows for both variables. To get the values we would add .values to the end of the function.
+We can use the pandas [.iloc](http://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html) function to output all columns and rows for both variables. To get the values we would add .values to the end of the function.
 
 ```python
 # Outputs the columns Country -> Salary + all it's values - Dependent Variable (DV)
@@ -43,7 +43,7 @@ y = dataset.iloc[:, 3].values
 ```
 
 ### Missing Data
-Sometimes our dataset will have empty fields. In order to prevent any errors with our models we need to occupy this space. One method is to fill them with the mean of each column. This can be done using the [imputer function](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Imputer.html) from the Scikit-Learn library.
+Sometimes our dataset will have empty fields. In order to prevent any errors with our models we need to occupy this space. One method is to fill them with the mean of each column. This can be done using the [imputer class](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Imputer.html) from the Scikit-Learn library.
 
 ```python
 # Import library and function
