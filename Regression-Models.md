@@ -1,5 +1,3 @@
-# Regression Models
-
 ## What is the difference between Regression and Classification?
 Regression is used to predict data that can be measured (continuous data).
 
