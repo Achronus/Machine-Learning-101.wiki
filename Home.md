@@ -1,7 +1,3 @@
-Please refer to the information on the readme file [here](https://github.com/Achronus/Machine-Learning-101)
-
-As a shortcut, here is the Table of Contents:
-
 ### Machine Learning
 * [Data Preprocessing](https://github.com/Achronus/Machine-Learning-101/wiki/Data-Preprocessing)
 * [Regression Models](https://github.com/Achronus/Machine-Learning-101/wiki/Regression-Models)
