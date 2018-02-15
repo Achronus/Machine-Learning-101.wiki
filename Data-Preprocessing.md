@@ -96,6 +96,11 @@ y = labelEncoder_y.fit_transform(y)
 #### Dummy Variable Trap
 Sometimes you may encounter the dummy variable trap. This is when you have ALL your dummy encoded variables included in your model, doing this can prevent the regression from working properly. This is due to them being highly correlated. For example: if you have 9 dummy variables, you only need 8 to be included. Always remove 1 dummy variable from the total number.
 
+```python
+# Avoiding the Dummy Variable Trap (Remove first column from X)
+X = X[:, 1:]
+```
+
 ### Splitting the Dataset
 We need to split the dataset into 2 sets: the test set & the training set. This is done to provide our model with enough information to make effective at making predictions. We train it on the majority of the data and then test its performance on a smaller sample. 
 
