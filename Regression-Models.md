@@ -166,7 +166,7 @@ regressor.fit(X, y)
 This is a form of ensemble learning, it uses multiple of the same algorithm (in this case the Decision Tree Regression) and puts them together to make a more powerful model.
 
 How it works:
-* Step 1 - Pick at random K data points fro the Training set.
+* Step 1 - Pick at random K data points from the Training set.
 * Step 2 - Build the Decision Tree associated to these K data points.
 * Step 3 - Choose the number Ntree of trees you want to build and repeat steps 1 & 2.
 * Step 4 - For a new data point, make each one of your Ntrees predict the value of Y for the data point in question. 
