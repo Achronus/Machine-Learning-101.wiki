@@ -162,4 +162,42 @@ classifier.fit(X_train, y_train)
 ```
 
 ## Evaluating Classification Models Performance
+This section consists of helpful factors that can be used to improve classification models.
 
+### Confusion Matrix
+This is used to give a quick overview of how well your model is performing. It usually consists of 4 cells in a table (sometimes more), the top left & bottom right cells are the amount of correct predictions. Calculating the values in these cells, you can easily identify if the dataset has a good accuracy rating. 
+
+![Confusion Matrix](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/confusion-matrix.png)
+
+### Accuracy Paradox
+This is used to determine how the model is doing in terms of Precision and Recall. This is needed along with accuracy to make a suitable model. 
+
+Precision is the number of True Positives divided by the number of True Positives and False Positives. It is also called the Positive Predictive Value (PPV).
+
+![Sensitivity](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/sensitivity.png)
+
+Recall is the same equation as Precision. It is also called Sensitivity or the True Positive Rate.
+
+![Detailed Confusion Matrix](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/detailed-confusion-matrix.png)
+
+### Cumulative Accuracy Profile (CAP) Curve
+This is a method of Accuracy Paradox. It's used to compare different model results to assess which model performs better. 
+
+Cap Curve Analysis is the process of identifying the accuracy ration of a model. This can be calculated in two ways:
+
+1. Finding the area of the Perfect Model and the area of the Good Model then dividing them by each other. This gives a ration between 0 and 1, the closer to 1 the better the model.
+
+![Cap Curve Analysis method 1](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/cap-curve-analysis1.png)
+
+2. Find 50% on the horizontal axis and look where it crossed the model. Follow the crossover to the vertical axis. 
+
+![Cap Curve Analysis method 2](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/cap-curve-analysis2.png)
+
+How a model scales:
+* If your model is < 60% = Rubbish
+* If your model is between 60% -> 70% = Poor
+* If your model is between 70% -> 80% = Good
+* If your model is between 80% -> 90% = Very Good
+* If your model is between 90% -> 100% = Too Good
+
+If your model is 'Too Good' then double check your model. Having a too good model is known as overfitting.
