@@ -127,7 +127,7 @@ Diagram explanation:
 * In this diagram, there are a total of 3 RBMs.
 * The green box contains the 1st RBM.
 * The yellow box contains the 2nd RBM.
-   * Even though the digram shows the bottom layer in this box as a row of hidden nodes, these are in fact the visible 
+   * Even though the diagram shows the bottom layer in this box as a row of hidden nodes, these are in fact the visible 
      nodes for that RBM connected.
    * This bottom layer is the hidden nodes row for the 1st RBM and the visible nodes layer for the 2nd RBM.
 * The purple box contains the 3rd RBM.
