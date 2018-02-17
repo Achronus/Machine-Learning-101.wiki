@@ -129,3 +129,39 @@ The function we are going to use (as it's easier to calculate) is:
 ![Modified Cross-Entropy Equation](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/dl/modified-cross-entropy-formula.png)
 
 A Cross-Entropy function is used to calculate the Loss Function and helps to get a neural network to an optimal state. This method is the preferred method for classification. If using regression, you would use Mean Squared Error.
+
+See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/1.%20convolutional_neural_network.py) for an example of a CNN.
+
+```python
+#----------------------------------------
+# Part 1 - Building the CNN
+#----------------------------------------
+# Importing the Keras libraries and packages
+from keras.models import Sequential
+from keras.layers import Convolution2D, MaxPooling2D, Flatten, Dense
+
+# Initialising the CNN
+classifier = Sequential()
+
+# Step 1 - Convolution
+classifier.add(Convolution2D(32, (3, 3), input_shape = (64, 64, 3), activation = 'relu', data_format = 'channels_last' ))
+# Step 2 - Max Pooling
+classifier.add(MaxPooling2D(pool_size = (2, 2) ))
+
+# Step 1 - Convolution (Secondary)
+classifier.add(Convolution2D(32, (3, 3), activation = 'relu', data_format = 'channels_last' ))
+# Step 2 - Max Pooling (Secondary)
+classifier.add(MaxPooling2D(pool_size = (2, 2) ))
+
+# Step 3 - Flattening
+classifier.add(Flatten())
+
+# Step 4 - Full connection
+# Hidden Layer
+classifier.add(Dense(units = 128, activation = 'relu'))
+# Output Layer - uses sigmoid for 'Binary' (two values) and uses 'Softmax' for 3+ values
+classifier.add(Dense(units = 1, activation = 'sigmoid'))
+
+# Compiling the CNN
+classifier.compile(optimizer = 'adam', loss = 'binary_crossentropy', metrics = ['accuracy'])
+```
