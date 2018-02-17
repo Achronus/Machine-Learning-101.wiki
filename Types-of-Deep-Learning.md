@@ -8,6 +8,8 @@ Common models for this are:
 * Deep Boltzmann Machines for Recommendation Systems
 * AutoEncoders for Recommendation Systems
 
+![Deep Learning Network Types](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/dl/dl-network-types.png)
+
 ### Table of Contents
 * [Supervised Deep Learning Models](https://github.com/Achronus/Machine-Learning-101/wiki/Types-of-Deep-Learning)
   * [Artificial Neural Networks (ANN)](https://github.com/Achronus/Machine-Learning-101/wiki/Artificial-Neural-Networks-(ANN))
