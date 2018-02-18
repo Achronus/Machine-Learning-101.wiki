@@ -1,6 +1,6 @@
-Reinforcement Learning is used to solve interacting problems and is used in Artificial Intelligence to train machines to perform tasks such as walking.
+Reinforcement Learning consists of different environments in which the AI takes an action and then returns a state where they can be rewarded based on the state it takes. The state taken doesn't always provide it with a reward.
 
-Desired outcomes provide the AI with reward (1) and undesired with punishment (0). The models learn through trial and error.
+A real life example consists of training a dog. If it obeys a command, you give it a treat. If it doesn't, you don't give it a treat. Through that process it learns what action it needs to take in certain states to receive the reward. The state are the commands you are giving it. Desired outcomes provide the AI with reward (1) and undesired with punishment (0). The models learn through trial and error.
 
 ## Table of Contents
 * [Multi-Armed Bandit Problem](#multi-armed-bandit-problem)
