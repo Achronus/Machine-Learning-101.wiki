@@ -26,6 +26,7 @@
 * [Generative Adversarial Networks (GANs)](https://github.com/Achronus/Machine-Learning-101/wiki/Generative-Adversarial-Networks-(GANs))
 
 ### Artificial Intelligence
+* [Q-Learning](https://github.com/Achronus/Machine-Learning-101/wiki/Q-Learning)
 * [Deep Q-Learning](https://github.com/Achronus/Machine-Learning-101/wiki/Deep-Q-Learning)
 * [Deep Convolutional Q-Learning](https://github.com/Achronus/Machine-Learning-101/wiki/Deep-Convolutional-Q-Learning)
 * [Asynchronous Advantage Actor-Critic (A3C)](https://github.com/Achronus/Machine-Learning-101/wiki/Asynchronous-Advantage-Actor-Critic-(A3C))
