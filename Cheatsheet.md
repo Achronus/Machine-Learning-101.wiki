@@ -1,10 +1,10 @@
-### General
+## General
 
 * import [numpy](http://www.numpy.org/) as np
 * import [pandas](https://pandas.pydata.org/) as pd
 * import [matplotlib.pyplot](https://matplotlib.org/) as plt
 
-### [Scikit-Learn (Sklearn)](http://scikit-learn.org/stable/)
+## [Scikit-Learn (Sklearn)](http://scikit-learn.org/stable/)
 
 #### General
 * .fit() - used to find the internal parameters of a model
@@ -70,6 +70,16 @@
    * [KernelPCA](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.KernelPCA.html) - Kernel PCA model
 
 
-### Keras
+## Keras
 
+* from keras.models import Sequential - basic building block to creating a model
+
+* from keras.layers import ...
+   * Dense - basic function for linear models
+   * Dropout - used to add dropout to layers
+   * Flatten - used to flatten convolutional layers
+   * Convolution2D - a basic convolutional layer
+   * MaxPooling2D - used to apply max pooling to a convolutional layer
+
+* from keras.wrappers.scikit_learn import KerasClassifier - used to wrap a sequential model to allow the model to be fit to datasets
 
