@@ -1,3 +1,6 @@
+### Cheatsheet
+This consists of all models used within machine learning that are useful to me. The cheatsheet can be found [here](https://github.com/Achronus/Machine-Learning-101/wiki/Cheatsheet)
+
 ### Machine Learning
 * [Data Preprocessing](https://github.com/Achronus/Machine-Learning-101/wiki/Data-Preprocessing)
 * [Regression Models](https://github.com/Achronus/Machine-Learning-101/wiki/Regression-Models)
