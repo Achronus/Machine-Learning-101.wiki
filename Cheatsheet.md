@@ -72,14 +72,13 @@
 
 ## Keras
 
-* from keras.models import Sequential - basic building block to creating a model
+* from keras.models import [Sequential](https://keras.io/models/sequential/) - basic building block to creating a model
 
 * from keras.layers import ...
-   * Dense - basic function for linear models
-   * Dropout - used to add dropout to layers
-   * Flatten - used to flatten convolutional layers
-   * Convolution2D - a basic convolutional layer
-   * MaxPooling2D - used to apply max pooling to a convolutional layer
+   * [Dense](https://keras.io/layers/core/#dense) - basic function for linear models
+   * [Dropout](https://keras.io/layers/core/#dropout) - used to add dropout to layers
+   * [Flatten](https://keras.io/layers/core/#flatten) - used to flatten convolutional layers
+   * [Conv2D](https://keras.io/layers/convolutional/#conv2d) - a basic convolutional layer
+   * [MaxPooling2D](https://keras.io/layers/pooling/#maxpooling2d) - used to apply max pooling to a convolutional layer
 
-* from keras.wrappers.scikit_learn import KerasClassifier - used to wrap a sequential model to allow the model to be fit to datasets
-
+* from keras.wrappers.scikit_learn import [KerasClassifier](https://keras.io/scikit-learn-api/) - used to wrap a sequential model to allow the model to be fit to datasets
