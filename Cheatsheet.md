@@ -38,7 +38,7 @@
 * from sklearn.model_selection import ...
    * [train_test_split](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html) - used for splitting data into test sets and training sets
    * [cross_val_score](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_val_score.html) - used for K-Fold Cross Validation
-   * [GridSearchCV](http://scikit-learn.org/0.15/modules/generated/sklearn.grid_search.GridSearchCV.html) - used for grid search (tuning models)
+   * [GridSearchCV](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) - used for grid search (tuning models)
 
 
 #### Accuracy & Predictions
