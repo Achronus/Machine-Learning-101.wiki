@@ -1,3 +1,13 @@
+## Table of Contents
+* [General](#general)
+* [Scikit-Learn (Sklearn)](#scikit-learn-sklearn)
+   * [General](#general-1)
+   * [Data Preprocessing](#data-preprocessing)
+   * [Model Selection](#model-selection)
+   * [Accuracy & Predictions](#accuracy--predictions)
+   * [Models](#models)
+* [Keras](#keras)
+
 ## General
 
 * import [numpy](http://www.numpy.org/) as np
